@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gauravsurroach.github.io/StyleAvenueUnisexSalon/sitemap.xml
+Sitemap: https://styleavenueunisexsalon.in/sitemap.xml
