@@ -226,9 +226,10 @@
 
     /* ---------- Founder ---------- */
     .founder-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
-    .founder-media{position:relative;margin:0}
-    .founder-media::before{content:"";position:absolute;inset:1.25rem -1.25rem -1.25rem 1.25rem;border:1px solid var(--gold);border-radius:var(--radius-lg);opacity:.55}
-    .founder-media img{position:relative;border-radius:var(--radius-lg);aspect-ratio:3/4;object-fit:cover;width:100%;box-shadow:var(--shadow)}
+    .founder-media{position:relative;margin:0;isolation:isolate}
+    .founder-media::before{content:"";position:absolute;z-index:-1;inset:1.25rem -1.25rem -1.25rem 1.25rem;border:1px solid var(--gold);border-radius:var(--radius-lg);opacity:.55}
+    .founder-media picture{display:block}
+    .founder-media img{display:block;border-radius:var(--radius-lg);width:100%;height:auto;box-shadow:var(--shadow)}
     .founder-copy p{color:var(--text-dim);font-size:1.05rem}
     .founder-copy .lead{font:500 clamp(1.35rem,2.4vw,1.7rem)/1.4 var(--serif);font-style:italic;color:var(--text);margin-bottom:1.25rem}
     .founder-points{display:grid;gap:.9rem;margin:1.75rem 0 2.25rem}
@@ -575,8 +576,11 @@
     <!-- ================= Founder ================= -->
     <section id="founder" class="section" aria-labelledby="founder-title">
       <div class="container founder-grid">
-        <figure class="founder-media reveal">
-          <img src="images/founder-with-bride.webp" alt="Seema Sarroch, founder of Style Avenue, with a bride in a maroon bridal lehenga, in front of the salon's illuminated SA sign" loading="lazy" width="900" height="1200">
+        <figure class="founder-media">
+          <picture>
+            <source srcset="images/seema-sarroch-founder.webp" type="image/webp">
+            <img src="images/seema-sarroch-founder.jpg" alt="Seema Sarroch, founder of Style Avenue, with a bride in a maroon bridal lehenga, in front of the salon's illuminated SA sign" width="900" height="1200" decoding="async">
+          </picture>
         </figure>
         <div class="founder-copy">
           <p class="eyebrow reveal">Meet our founder</p>
